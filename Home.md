@@ -26,3 +26,5 @@ There is three(3) parts to the Update UI. Check for Running Applications, Perfor
 
 * ![Denote A](http://www.gregsitservices.com/wwiv/a.png) WWIV Running Programs | All MUST Be Offline Before Update
 * ![Denote B](http://www.gregsitservices.com/wwiv/b.png) Restart Button | Manually Close ALL Programs and Restart The Update
+
+OFF TO BED SHE SAID, OR IT WILL BE YOUR HEAD!
