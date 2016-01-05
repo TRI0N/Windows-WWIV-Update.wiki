@@ -4,13 +4,13 @@ The Update UI for Windows is pretty straight forward. Designed entirely on the M
 
 Below I will point out and identify the two(2) Main UI Forms that will get your system up to date or used to restore an earlier build in the event of something going wrong with a newer build.
 
-## Getting To Know The User Interface (UI)
+## Getting To Know The "User Interface" (UI)
 
 **1) Application Startup**<br />
 One thing you might notice is that is takes a short period of time to start the application after giving it Administrative Privileges. This is due to the Application fetching the latest Versions Numbers for v5.0 and v5.1 from the WWIVBBS.org Jenkins Server. This could depend on your connection but should be relatively fast.
 
-**2) Main UI**<br />
-The Main Interface is very simplified. You have the Latest v5.1 Development Build, The Current Official v5.0 Build and the "Other Build Number" for options.
+**2) Main User Interface**<br />
+The Main UI is very simplified. You have the Latest v5.1 Development Build, The Current Official v5.0 Build and the "Other Build Number" for options.
 
 ![Figure 1](http://www.gregsitservices.com/wwiv/figure1.png)<br />Figure 1
 
@@ -19,7 +19,7 @@ The Main Interface is very simplified. You have the Latest v5.1 Development Buil
 * ![Denote C](http://www.gregsitservices.com/wwiv/c.png) Other Build Number | Used for personal preference of Build Number or Going Backwards*<br />
 Note: * Going Backwards is NOT supported from Point Releases. Example: You CANNOT go back to v5.0 from v5.1! You will need to Restore from one of your Backups!
 
-**3) Update Interface**<br />
+**3) Update User Interface**<br />
 There is three(3) parts to the Update UI. Check for Running Applications, Perform Update and Launch WWIV.
 
 ![Figure 2](http://www.gregsitservices.com/wwiv/figure2.png)<br />Figure 2
