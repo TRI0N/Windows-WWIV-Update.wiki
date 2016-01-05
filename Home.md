@@ -1,6 +1,6 @@
 # Welcome to the Windows WWIV 5 Update wiki!
 
-The Update UI for Windows is pretty straight forward. Designed entirely off the Microsoft .NET 4.5.2 requirements of WWIV it was created to simplify the hassle of Backing Up your WWIV, Fetching the Latest or Desired Build, Extracting only the files needed and getting your BBS Back up in a short period of time
+The Update UI for Windows is pretty straight forward. Designed entirely on the Microsoft .NET 4.5.2 requirements of WWIV it was created to simplify the hassle of Backing Up your WWIV, Fetching the Latest or Desired Build, Extracting only the files needed and getting your BBS Back up in a short period of time
 
 Below I will point out and identify the 2 Forms that will get your system up to date or used to restore an earlier build in the even of something going wrong with a newer build.
 
