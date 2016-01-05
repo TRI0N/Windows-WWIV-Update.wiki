@@ -17,4 +17,4 @@ The Main Interface is very simplified. You have the Latest v5.1 Development Buil
 * ![Denote A](http://www.gregsitservices.com/wwiv/a.png) Latest WWIV 5.1 Build | The Development Build
 * ![Denote B](http://www.gregsitservices.com/wwiv/b.png) Latest WWIV 5.0 Build | The Official WWIV Release Build
 * ![Denote C](http://www.gregsitservices.com/wwiv/c.png) Other Build Number | Used for preference of Build Number or Going Backwards(*)<br />
-Note: * Going Backwards is NOT supported from Point Releases. Example you CANNOT go back from v5.0 from v5.1! You will need to Restore from one of your Backups!
+Note: * Going Backwards is NOT supported from Point Releases. Example you CANNOT go back to v5.0 from v5.1! You will need to Restore from one of your Backups!
