@@ -23,3 +23,6 @@ Note: * Going Backwards is NOT supported from Point Releases. Example you CANNOT
 There is three(3) parts to the Update Interface. Check for Running Applications, Perform Update and Launch WWIV.
 
 ![Figure 2](http://www.gregsitservices.com/wwiv/figure2.png)<br />Figure 2
+
+* ![Denote A](http://www.gregsitservices.com/wwiv/a.png) WWIV Running Programs | All MUST Be Offline Before Update
+* ![Denote B](http://www.gregsitservices.com/wwiv/b.png) Restart Button | Close ALL Programs and Restart The Update
