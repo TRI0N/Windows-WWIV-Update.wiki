@@ -6,7 +6,7 @@ Below I will point out and identify the two(2) Main UI Forms that will get your 
 
 ## Getting To Know The User Interface (UI)
 
-**1) Program Startup**<br />
+**1) Application Startup**<br />
 One thing you might notice is that is takes a short period of time to start the application after giving it Administrative Privileges. This is due to the Application fetching the latest Versions Numbers for v5.0 and v5.1 from the WWIVBBS.org Jenkins Server. This could depend on your connection but should be relatively fast.
 
 **2) Main UI**<br />
