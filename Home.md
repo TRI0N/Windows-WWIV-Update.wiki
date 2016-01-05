@@ -19,4 +19,7 @@ The Main Interface is very simplified. You have the Latest v5.1 Development Buil
 * ![Denote C](http://www.gregsitservices.com/wwiv/c.png) Other Build Number | Used for preference of Build Number or Going Backwards(*)<br />
 Note: * Going Backwards is NOT supported from Point Releases. Example you CANNOT go back to v5.0 from v5.1! You will need to Restore from one of your Backups!
 
+**3) Update Interface**<br />
+There is three(3) parts to the Update Interface. Check for Running Applications, Perform Update and Launch WWIV.
+
 ![Figure 2](http://www.gregsitservices.com/wwiv/figure2.png)<br />Figure 2
