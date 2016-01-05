@@ -2,7 +2,7 @@
 
 The Update UI for Windows is pretty straight forward. Designed entirely on the Microsoft .NET 4.5.2 Framework requirements of WWIV. It was created to simplify the hassle of Backing Up your WWIV, Fetching the Latest or Desired Build, Extracting only the files needed and getting your BBS Back up in a short period of time
 
-Below I will point out and identify the two(2) UI Forms that will get your system up to date or used to restore an earlier build in the event of something going wrong with a newer build.
+Below I will point out and identify the two(2) Main UI Forms that will get your system up to date or used to restore an earlier build in the event of something going wrong with a newer build.
 
 ## Getting To Know The User Interface
 
@@ -20,7 +20,7 @@ The Main Interface is very simplified. You have the Latest v5.1 Development Buil
 Note: * Going Backwards is NOT supported from Point Releases. Example: You CANNOT go back to v5.0 from v5.1! You will need to Restore from one of your Backups!
 
 **3) Update Interface**<br />
-There is three(3) parts to the Update Interface. Check for Running Applications, Perform Update and Launch WWIV.
+There is three(3) parts to the Update UI. Check for Running Applications, Perform Update and Launch WWIV.
 
 ![Figure 2](http://www.gregsitservices.com/wwiv/figure2.png)<br />Figure 2
 
