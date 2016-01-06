@@ -49,3 +49,8 @@ Figure 4 above illustrates that Updates are being performed by giving you a Perc
 
 **Launch WWIV**<br />
 ![Figure 5](http://www.gregsitservices.com/wwiv/figure5.png)<br />Figure 5
+
+* ![Denote A](http://www.gregsitservices.com/wwiv/a.png) Update Complete
+* ![Denote B](http://www.gregsitservices.com/wwiv/b.png) Launch WWIV Buttons or Exit
+
+Figure 5 above illustrates that everything was updated and you can now either Launch WWIV, Launch WWIV with Network or Exit. You're now up to date!
