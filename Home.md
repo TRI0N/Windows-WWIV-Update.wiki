@@ -22,9 +22,30 @@ Note: * Going Backwards is NOT supported from Point Releases. Example: You CANNO
 **3) Update User Interface**<br />
 There is three(3) parts to the Update UI. Check for Running Applications, Perform Update and Launch WWIV.
 
+**Check for Running Applications**<br />
 ![Figure 2](http://www.gregsitservices.com/wwiv/figure2.png)<br />Figure 2
 
 * ![Denote A](http://www.gregsitservices.com/wwiv/a.png) WWIV Running Programs | All MUST Be Offline Before Update
 * ![Denote B](http://www.gregsitservices.com/wwiv/b.png) Restart Button | Manually Close ALL Programs and Restart The Update
 
-OFF TO BED SHE SAID, OR IT WILL BE YOUR HEAD!
+Figure 2 above illustrates the bbs.exe (WWIV) and WWIV5TelnetServer.exe are currently running while binkp.cmd (Network) is Offline. Update cannot be performed while any of these programs are Online.
+
+![Figure 3](http://www.gregsitservices.com/wwiv/figure3.png)<br />Figure 3
+
+* ![Denote A](http://www.gregsitservices.com/wwiv/a.png) WWIV Running Programs | All Programs Are Offline
+* ![Denote B](http://www.gregsitservices.com/wwiv/b.png) WWIV Update Button | Updates Can Now Be Performed
+
+Figure 3 above illustrates that everything is ready for Updates.
+
+**Perform Updates**<br />
+![Figure 4](http://www.gregsitservices.com/wwiv/figure4.png)<br />Figure 4
+
+* ![Denote A](http://www.gregsitservices.com/wwiv/a.png) Updates Are Being Performed| All Is Good
+Figure 4 above illustrates that Updates are being performed by giving you a Percentage and Progress Bar of the updates. The update performs the following tasks:
+
+1. Backs Up your WWIV Directory to your Documents Folder into a Zip File.
+2. Downloads the Build into your Downloads Folder.
+3. Extracts the Files from the Build Download into your WWIV for Update.
+
+**Launch WWIV**<br />
+![Figure 5](http://www.gregsitservices.com/wwiv/figure5.png)<br />Figure 5
